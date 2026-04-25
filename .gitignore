@@ -1,0 +1,13 @@
+# Audit output: contains hostname, MAC, S/N, public IP — never commit
+WindowsAudit-*.html
+WindowsAudit-*.json
+test-output/
+run-default/
+run-deep/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
