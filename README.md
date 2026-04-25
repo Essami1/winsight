@@ -11,7 +11,7 @@ No installation, no external modules, no telemetry — just copy the folder to a
 | Default | `Run-Audit.bat` | ~90 s | 22 collection steps, 52 fields | Everyday health check |
 | Default + admin | `Run-Audit-Admin.bat` | ~90 s | Same + BitLocker, TPM, full Defender state, boot timings | Quarterly / before/after a fix |
 | Deep | `Run-Audit-Deep.bat` | ~2 min | 61 steps, 93 fields | Investigating a specific issue |
-| Deep + admin | `Run-Audit-Deep.bat` (right-click → Run as administrator) | ~2 min | Everything | Full diagnostic |
+| Deep + admin | `Run-Audit-Deep-Admin.bat` | ~2-3 min | Everything (incl. ChkDsk, DISM CheckHealth, shadow copies, Defender exclusions) | Full diagnostic |
 
 ## What it captures
 
@@ -50,7 +50,8 @@ No installation, no external modules, no telemetry — just copy the folder to a
 2. Double-click one of:
    - `Run-Audit.bat` — fast, no admin needed
    - `Run-Audit-Admin.bat` — UAC prompt, captures BitLocker / TPM / full Defender state
-   - `Run-Audit-Deep.bat` — slower, all sections
+   - `Run-Audit-Deep.bat` — slower, all sections, no admin
+   - `Run-Audit-Deep-Admin.bat` — full diagnostic with admin (ChkDsk, DISM, shadow copies, Defender exclusions)
 
 The HTML report opens automatically when the run finishes.
 
